@@ -2,3 +2,6 @@
 bin/
 .claude/settings.local.json
 .public-denylist
+
+# Claude Code desktop: per-session worktrees
+.claude/worktrees/

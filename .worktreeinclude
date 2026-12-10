@@ -1,0 +1,3 @@
+# Gitignored files the Claude desktop app copies into each new session worktree
+.env
+.claude/settings.local.json
